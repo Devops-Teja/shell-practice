@@ -4,3 +4,5 @@
 echo "Hello world!"
 
 echo "Hi, I am learning GIT and this is teja say hi"
+
+echo "I need to pull the code to the linux server"
